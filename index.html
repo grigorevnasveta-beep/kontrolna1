@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Підсумкова робота: Механічні та електромагнітні хвилі, 9 клас</title>
+<meta name="claude:search" content="Онлайн-контрольна робота з фізики для 9 класу на тему хвиль з таймером на 30 хвилин. перемішує варіанти, веде журнал порушень (вихід з вкладки, копіювання) і формує зведений звіт для вчителя.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7f9;--fg:#1c2330;--mut:#5d6778;--card:#fff;--bd:#d9dee6;--ac:#1f6feb;--acfg:#fff;--bad:#c62828;--ok:#2e7d32;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171d;--fg:#e8ebf0;--mut:#9aa4b5;--card:#1d222b;--bd:#323946;--ac:#5b9bff;--acfg:#0b1220;--bad:#ff6b6b;--ok:#6fcf74;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14171d;--fg:#e8ebf0;--mut:#9aa4b5;--card:#1d222b;--bd:#323946;--ac:#5b9bff;--acfg:#0b1220;--bad:#ff6b6b;--ok:#6fcf74;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:12px 0}
+h1{font-size:1.25rem;margin:.2em 0}h3{font-size:1rem;margin:0 0 6px;color:var(--mut)}
+input,select,button,textarea{font:inherit;color:var(--fg)}
+input[type=text],input[type=number],select,textarea{background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px 10px;max-width:100%}
+textarea{width:100%;min-height:90px}
+button{background:var(--ac);color:var(--acfg);border:0;border-radius:8px;padding:10px 16px;cursor:pointer;font-weight:600}
+button.g{background:transparent;color:var(--ac);border:1px solid var(--bd)}
+label.o{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}label.o:hover{background:var(--bg)}
+.part{margin:8px 0}.u{color:var(--mut)}
+#bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:space-between;gap:8px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 14px;font-weight:700}
+#bar span:first-child{font-variant-numeric:tabular-nums}.warn{color:var(--bad)}
+.nosel .q{user-select:none;-webkit-user-select:none}.nosel .q input,.nosel .q select{user-select:text;-webkit-user-select:text}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}
+details{margin:2px 0}small{color:var(--mut)}.hide{display:none}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LT='АБВГД',KEY='phys9wave',DUR=1800;
+const V=[[{"h":"Початковий рівень","t":"Як називають хвилі, у яких частинки середовища коливаються вздовж напрямку поширення хвилі?","parts":[{"k":"mc","l":"","o":["Поперечні","Поздовжні","Електромагнітні","Стоячі"],"p":1}]},{"h":"Початковий рівень","t":"Яке фізичне явище покладено в основу роботи ехолота та ультразвукової діагностики (УЗД)?","parts":[{"k":"mc","l":"","o":["Заломлення хвиль","Відбивання звуку (луна)","Поглинання звуку","Дисперсія хвиль"],"p":1}]},{"h":"Початковий рівень","t":"Під час переходу звукової хвилі з повітря у воду швидкість її поширення зростає майже в 4,4 раза, а частота коливань залишається незмінною. Як при цьому зміниться довжина звукової хвилі?","parts":[{"k":"mc","l":"","o":["Збільшиться в 4,4 раза","Зменшиться в 4,4 раза","Не зміниться","Зменшиться до нуля"],"p":1}]},{"h":"Середній рівень","t":"Установіть відповідність між діапазоном електромагнітних хвиль та його властивістю або застосуванням:<br>А) Висока проникна здатність; використовують у медицині для виявлення переломів кісток<br>Б) Випромінюється нагрітими тілами; прилади нічного бачення та пульти ДК<br>В) Найбільша частота та найменша довжина хвилі; виникає під час ядерних реакцій<br>Г) Спричиняє засмагу шкіри та утворення вітаміну D; у великих дозах згубне для бактерій<br>Д) Сприймається безпосередньо органами слуху людини","parts":[{"k":"sel","l":"1. Інфрачервоне випромінювання","o":["А","Б","В","Г","Д"],"p":0.375},{"k":"sel","l":"2. Ультрафіолетове випромінювання","o":["А","Б","В","Г","Д"],"p":0.375},{"k":"sel","l":"3. Рентгенівське випромінювання","o":["А","Б","В","Г","Д"],"p":0.375},{"k":"sel","l":"4. Гамма-випромінювання","o":["А","Б","В","Г","Д"],"p":0.375}]},{"h":"Середній рівень","t":"Звуковий генератор увімкнули спочатку на частоту 200 Гц, а потім перемкнули на 1000 Гц, зберігши незмінною амплітуду коливань мембрани гучномовця. Як змінилися висота тону та гучність звуку?","parts":[{"k":"mc","l":"","o":["Висота тону підвищилася, а гучність практично не змінилася","Висота тону знизилася, а гучність зросла","І висота тону, і гучність значно зменшилися","Висота тону не змінилася, а гучність зросла в 5 разів","Звук перейшов в ультразвуковий діапазон і став нечутним"],"p":1.5}]},{"h":"Достатній рівень","t":"Радіостанція веде передачу на частоті 100 МГц. Визначте довжину електромагнітної хвилі, яку випромінює антена. c = 3·10⁸ м/с.","parts":[{"k":"num","l":"Довжина хвилі λ =","u":"м","p":2}]},{"h":"Достатній рівень","t":"На рисунку зображено миттєвий знімок поперечної хвилі, що поширюється вздовж пружного шнура. а) Визначте за графіком довжину хвилі та амплітуду (у СІ). б) Обчисліть швидкість поширення хвилі, якщо кожна точка шнура здійснює 5 коливань за 2 с.","fig":1,"parts":[{"k":"num","l":"λ =","u":"м","p":0.25},{"k":"num","l":"A =","u":"м","p":0.25},{"k":"num","l":"v =","u":"м/с","p":1}]},{"h":"Високий рівень","t":"Ехолот дослідницького судна надіслав вертикально вниз ультразвуковий імпульс і прийняв відбитий від дна сигнал через 1,6 с. Визначте глибину моря під судном і довжину ультразвукової хвилі у воді, якщо частота сигналу 30 кГц, а швидкість звуку в морській воді 1500 м/с.","parts":[{"k":"num","l":"Глибина h =","u":"м","p":1.25},{"k":"num","l":"Довжина хвилі λ =","u":"м","p":1.25}]}],[{"h":"Початковий рівень","t":"У якому середовищі не можуть поширюватися звукові хвилі?","parts":[{"k":"mc","l":"","o":["У повітрі","У воді","У вакуумі","У сталевому рейковому полотні"],"p":1}]},{"h":"Початковий рівень","t":"Яку фізичну величину визначають як відстань, на яку поширюється хвиля за час, що дорівнює одному періоду коливань?","parts":[{"k":"mc","l":"","o":["Амплітуду хвилі","Довжину хвилі","Частоту хвилі","Швидкість хвилі"],"p":1}]},{"h":"Початковий рівень","t":"Під час грози спостерігач спочатку побачив спалах блискавки, а через 6 с почув гуркіт грому. На якій приблизно відстані стався розряд? (Швидкість звуку в повітрі 340 м/с)","parts":[{"k":"mc","l":"","o":["56,7 м","340 м","2040 м","6000 м"],"p":1}]},{"h":"Середній рівень","t":"Установіть відповідність між величиною або явищем та формулою:<br>А) v = λ / T &nbsp; Б) λ = v / ν &nbsp; В) h = (v · t) / 2 &nbsp; Г) ν = v / λ &nbsp; Д) λ = v · ν","parts":[{"k":"sel","l":"1. Довжина хвилі (через швидкість і частоту)","o":["А","Б","В","Г","Д"],"p":0.375},{"k":"sel","l":"2. Швидкість хвилі (через довжину хвилі та період)","o":["А","Б","В","Г","Д"],"p":0.375},{"k":"sel","l":"3. Частота хвилі (через швидкість і довжину хвилі)","o":["А","Б","В","Г","Д"],"p":0.375},{"k":"sel","l":"4. Відстань до перешкоди під час радіолокації або ехолокації","o":["А","Б","В","Г","Д"],"p":0.375}]},{"h":"Середній рівень","t":"Учень підніс увімкнений камертон, що звучить, до мікрофона осцилографа. Спочатку він ударив по камертону слабо, а згодом — значно сильніше. Як змінилися параметри звукової хвилі та вигляд синусоїди на екрані?","parts":[{"k":"mc","l":"","o":["Зросла гучність звуку та амплітуда на екрані, а частота коливань не змінилася","Підвищилася частота звуку, а гучність і амплітуда на екрані не змінилися","І гучність звуку, і частота коливань зменшилися вдвічі","Зменшилася швидкість звуку в повітрі","Звук перейшов в інфразвуковий діапазон"],"p":1.5}]},{"h":"Достатній рівень","t":"Звукова хвиля частотою 680 Гц поширюється в повітрі зі швидкістю 340 м/с. Визначте період коливань частинок повітря (у мілісекундах) та довжину хвилі.","parts":[{"k":"num","l":"Період T =","u":"мс","p":1},{"k":"num","l":"Довжина хвилі λ =","u":"м","p":1}]},{"h":"Достатній рівень","t":"На поверхні води в озері поширюється хвиля: поплавок за 10 с здійснив 20 повних коливань угору-вниз, а відстань між сусідніми гребенями хвилі становить 1,5 м. а) Визначте частоту коливань і швидкість хвилі. б) Чи переноситься вода хвилею в напрямку берега?","parts":[{"k":"num","l":"ν =","u":"Гц","p":0.375},{"k":"num","l":"v =","u":"м/с","p":0.375},{"k":"mc","l":"Чи переноситься вода?","o":["Так, вода переноситься до берега","Ні, хвиля переносить лише енергію, без перенесення речовини"],"p":0.75}]},{"h":"Високий рівень","t":"Радіолокатор аеропорту випромінює короткі радіоімпульси на довжині хвилі 15 см. Через 400 мкс після випромінювання локатор зафіксував сигнал, відбитий від літака. Визначте відстань до літака та частоту хвиль. c = 3·10⁸ м/с.","parts":[{"k":"num","l":"Відстань L =","u":"км","p":1.25},{"k":"num","l":"Частота ν =","u":"ГГц","p":1.25}]}]];
+const maxOf=q=>q.parts.reduce((s,p)=>s+p.p,0);
+const shuf=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fmt=x=>(Math.round(x*100)/100).toString().replace('.',',');
+const mmss=s=>{s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+let St=null,tm=null;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(St))}catch(e){}};
+try{const r=localStorage.getItem(KEY);if(r)St=JSON.parse(r)}catch(e){}
+
+function wave(){let d='';for(let x=0;x<=120;x+=2){const y=70-48*Math.sin(2*Math.PI*x/60);d+=(x?'L':'M')+(10+3*x)+' '+y.toFixed(1)}
+let g='';for(let x=0;x<=120;x+=10)g+=`<line x1="${10+3*x}" y1="14" x2="${10+3*x}" y2="126" stroke="currentColor" opacity=".12"/>`+(x%20==0?`<text x="${10+3*x}" y="140" font-size="10" text-anchor="middle" fill="currentColor">${x}</text>`:'');
+for(const y of[-8,-4,0,4,8])g+=`<line x1="10" y1="${70-6*y}" x2="370" y2="${70-6*y}" stroke="currentColor" opacity="${y?.12:.5}"/><text x="6" y="${73-6*y}" font-size="10" text-anchor="end" fill="currentColor">${y}</text>`;
+return`<svg viewBox="0 0 380 148" style="width:100%;max-width:420px;color:var(--mut)" role="img" aria-label="Графік поперечної хвилі, осі в сантиметрах">${g}<path d="${d}" fill="none" stroke="var(--ac)" stroke-width="2.5"/><text x="372" y="66" font-size="10" fill="currentColor" text-anchor="end">x, см</text><text x="16" y="12" font-size="10" fill="currentColor">y, см</text></svg>`}
+
+function start(){const n=$('#nm').value.trim(),c=$('#cl').value.trim();if(n.length<3||!c){$('#er').textContent='Вкажіть прізвище, ім’я та клас.';return}
+const v=Math.random()<.5?0:1;St={n,c,v,id:Math.random().toString(36).slice(2,10),t0:Date.now(),a:V[v].map(q=>q.parts.map(()=>'')),ord:V[v].map(q=>q.parts.map(p=>shuf((p.o||[]).length))),viol:[],away:0,hid:0,fs:0,done:0};
+try{const e=document.documentElement;if(e.requestFullscreen){e.requestFullscreen().then(()=>{St.fs=1;save()}).catch(()=>{})}}catch(e){}
+save();run()}
+
+function home(){$('#app').innerHTML=`<div class="card"><h1>Підсумкова робота. Фізика, 9 клас</h1><p>Тема: «Механічні та електромагнітні хвилі». Час на виконання — <b>30 хвилин</b>, таймер почнеться одразу після натискання кнопки. Відповіді перевіряються автоматично.</p><p><small>Під час роботи не залишайте вкладку, не копіюйте й не вставляйте текст, не змінюйте розмір вікна: усі такі дії фіксуються й потрапляють до звіту вчителя. Калькулятором користуватися можна. Дробові числа вводьте через кому або крапку.</small></p>
+<p><input type="text" id="nm" placeholder="Прізвище та ім’я" autocomplete="off" style="width:100%"></p><p><input type="text" id="cl" placeholder="Клас (наприклад, 9-А)" autocomplete="off" size="14"></p><p class="warn" id="er"></p><button id="go">Почати роботу</button></div>`;
+$('#go').onclick=start}
+
+function run(){document.body.classList.add('nosel');const q=V[St.v];
+$('#app').innerHTML=`<div id="bar"><span id="tmr">30:00</span><span id="vc"></span></div>`+q.map((x,i)=>`<section class="card q"><h3>№ ${i+1} · ${x.h} · до ${fmt(maxOf(x))} б.</h3><p>${x.t}</p>${x.fig?wave():''}${x.parts.map((p,j)=>{const nm=`q${i}_${j}`,cur=St.a[i][j];
+if(p.k=='num')return`<div class="part">${p.l} <input type="text" inputmode="decimal" autocomplete="off" size="9" data-i="${i}" data-j="${j}" value="${esc(cur)}"> <span class="u">${p.u}</span></div>`;
+if(p.k=='sel')return`<div class="part">${p.l} → <select data-i="${i}" data-j="${j}"><option value="">—</option>${p.o.map((o,k)=>`<option value="${k}"${cur===String(k)?' selected':''}>${o}</option>`).join('')}</select></div>`;
+return`<div class="part">${p.l?`<b>${p.l}</b>`:''}${St.ord[i][j].map((k,pos)=>`<label class="o"><input type="radio" name="${nm}" data-i="${i}" data-j="${j}" value="${k}"${cur===String(k)?' checked':''}> ${p.o.length>4||q[i].parts.length>1&&p.o.length>2?'':''}${LT[pos]}) ${p.o[k]}</label>`).join('')}</div>`}).join('')}</section>`).join('')+`<div class="card"><button id="fin">Завершити роботу</button></div>`;
+$('#fin').onclick=()=>{if($('#fin').dataset.s){finish()}else{$('#fin').dataset.s=1;$('#fin').textContent='Натисніть ще раз, щоб остаточно здати роботу'}};
+vcount();clearInterval(tm);tm=setInterval(tick,1000);tick()}
+const vcount=()=>{const e=$('#vc');if(e)e.innerHTML=St.viol.length?`<span class="warn">Зафіксовано порушень: ${St.viol.length}</span>`:''};
+function tick(){if(!St||St.done)return;const left=DUR-(Date.now()-St.t0)/1000;const e=$('#tmr');if(e){e.textContent='Залишилось '+mmss(left);e.className=left<300?'warn':''}if(left<=0)finish()}
+function viol(t){if(!St||St.done||!document.body.classList.contains('nosel'))return;const l=St.viol[St.viol.length-1];if(l&&l[1]==t&&Date.now()-St.t0-l[0]*1000<800)return;St.viol.push([Math.round((Date.now()-St.t0)/1000),t]);save();vcount()}
+document.addEventListener('change',e=>{const d=e.target.dataset;if(St&&!St.done&&d&&d.i!==undefined){St.a[d.i][d.j]=e.target.value;save()}});
+document.addEventListener('input',e=>{const d=e.target.dataset;if(St&&!St.done&&d&&d.i!==undefined&&e.target.type=='text'){St.a[d.i][d.j]=e.target.value;save()}});
+document.addEventListener('visibilitychange',()=>{if(!St||St.done)return;if(document.hidden){St.hid=Date.now();viol('Вихід з вкладки або згортання вікна')}else if(St.hid){St.away+=(Date.now()-St.hid)/1000;St.hid=0;save()}});
+window.addEventListener('blur',()=>viol('Втрата фокуса вікна'));
+['copy','cut','paste','contextmenu'].forEach(ev=>document.addEventListener(ev,e=>{if(document.body.classList.contains('nosel')){e.preventDefault();viol({copy:'Спроба копіювання',cut:'Спроба вирізання',paste:'Спроба вставки',contextmenu:'Права кнопка миші'}[ev])}}));
+document.addEventListener('keydown',e=>{const k=e.key.toLowerCase(),c=e.ctrlKey||e.metaKey;if(e.key=='PrintScreen'||e.key=='F12'||(c&&e.shiftKey&&'ijcs'.includes(k))||(c&&'upsa'.includes(k)&&k!='a'||c&&k=='a'&&!/INPUT|TEXTAREA/.test(e.target.tagName))){if(document.body.classList.contains('nosel')){e.preventDefault();viol('Заборонена комбінація клавіш ('+(c?'Ctrl+':'')+(e.shiftKey?'Shift+':'')+e.key+')')}}});
+document.addEventListener('fullscreenchange',()=>{if(St&&St.fs&&!St.done&&!document.fullscreenElement)viol('Вихід з повноекранного режиму')});
+let rz,w0=innerWidth;window.addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(Math.abs(innerWidth-w0)>150){viol('Суттєва зміна розміру вікна');w0=innerWidth}},400)});
+
+function finish(){if(!St||St.done)return;clearInterval(tm);if(St.hid){St.away+=(Date.now()-St.hid)/1000;St.hid=0}
+const used=Math.min(DUR,Math.round((Date.now()-St.t0)/1000));
+const R={id:St.id,n:St.n,c:St.c,v:St.v+1,tm:used,aw:Math.round(St.away),a:St.a,o:St.ord,vl:St.viol,ts:new Date().toISOString()};
+St.done=1;St.code=btoa(unescape(encodeURIComponent(JSON.stringify(R))));save();
+try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}
+document.body.classList.remove('nosel');result(R)}
+function result(R){$('#app').innerHTML=`<div class="card"><h1>Роботу здано</h1><p>${esc(St.n)}, ${esc(St.c)}. Варіант ${St.v+1}.</p><p>Час виконання: ${mmss(R.tm)}.</p><p><b>Передайте цей код вчителю (скопіюйте й надішліть або покажіть екран):</b></p><textarea id="cd" readonly>${St.code}</textarea><p><button id="cp">Скопіювати код</button></p><small>Оцінку вам повідомить вчитель після перевірки.</small></div>`;
+$('#cp').onclick=()=>{$('#cd').select();try{navigator.clipboard.writeText(St.code)}catch(e){document.execCommand&&document.execCommand('copy')}}}
+
+if(St&&St.done){document.body.classList.remove('nosel');result(JSON.parse(decodeURIComponent(escape(atob(St.code)))))}
+else if(St){viol('Перезавантаження сторінки');run()}
+else home();
+</script>
+</body>
+</html>
